@@ -1,4 +1,6 @@
 using Microsoft.EntityFrameworkCore;
+using Microsoft.Identity.Client;
+
 
 namespace _2526_2221050211_BaiThi.Data
 {
@@ -9,6 +11,8 @@ namespace _2526_2221050211_BaiThi.Data
             : base(options)
         {
         }
-        
+        public DbSet<MaNCC> MaNCCs;
+        public DbSet<TenNCC> TenNCCs;
+
     }
 }
